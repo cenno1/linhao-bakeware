@@ -1,0 +1,20 @@
+
+.sourcing-detail{max-width:1000px}
+.sourcing-detail>p,.sourcing-detail li{line-height:1.8;color:#4f5d68}
+.sourcing-detail h3{margin-top:32px;color:var(--navy)}
+.sourcing-detail p a{text-decoration:underline;text-underline-offset:3px}
+.sourcing-detail figure{margin:26px 0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;max-width:380px}
+.sourcing-detail figure img{display:block;margin:auto;max-width:280px;width:100%;height:auto}
+.sourcing-detail figcaption{font-size:.9rem;line-height:1.6;color:#4f5d68;margin-top:14px}
+.sourcing-detail .section-head{display:block}.sourcing-detail .section-head p{max-width:none}
+.sourcing-table-wrap{max-width:100%;overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:12px}
+.sourcing-table,.sourcing-table-wrap .quote-checklist{width:100%;min-width:560px;border-collapse:collapse;text-align:left;margin:0}
+.sourcing-table th,.sourcing-table td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+.sourcing-table caption,.sourcing-table-wrap caption{text-align:left;padding:14px;font-weight:700;color:var(--navy)}
+.sourcing-table thead{background:var(--navy);color:white}.sourcing-table tbody th{background:var(--cream)}
+.sourcing-table-wrap:focus-visible{outline:3px solid #b58b32;outline-offset:3px}
+.buyer-guide .sourcing-table-wrap th:first-child{width:18%}
+.buyer-guide .sourcing-table-wrap .quote-checklist{table-layout:auto}
+.buyer-guide figure{margin:28px 0}.buyer-guide figure img{border-radius:0}
+.buyer-guide figcaption{font-size:.9rem;line-height:1.6;color:#4f5d68}
+@media(max-width:480px){.sourcing-detail h2{font-size:1.9rem}.sourcing-detail h3{font-size:1.35rem}.sourcing-table th,.sourcing-table td{padding:10px}.sourcing-detail figure{margin-inline:0}.sourcing-detail .button-row a{white-space:normal}}
